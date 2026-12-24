@@ -14,7 +14,7 @@ Proyek klasifikasi untuk memprediksi tingkat pendapatan individu berdasarkan dat
 Proyek prediksi keberhasilan kampanye pemasaran perbankan (apakah nasabah akan berlangganan deposito berjangka atau tidak).
 * **Proses:** Penanganan data tidak seimbang, pembersihan data, serta perbandingan beberapa algoritma klasifikasi.
 * **Model Terbaik:** *Gradient Boosting* dengan akurasi **89,94%** (*F1-Score* **0,44**).
-* **Isi Folder:** Notebook eksperimen (`.ipynb`), dataset bersih (`.csv`), dan model terlatih (`.joblib`).
+* **Isi Folder:** Notebook eksperimen (`.ipynb`), notebook *deployment*, dataset bersih (`.csv`), dan model terlatih (`.joblib`).
 
 ### 3. [Telco Customer Churn Analysis](./telco-customer-churn)
 Proyek analisis dan prediksi pelanggan yang berpotensi berhenti berlangganan (*churn*) pada perusahaan telekomunikasi.
