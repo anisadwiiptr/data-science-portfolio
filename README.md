@@ -12,7 +12,7 @@ Proyek klasifikasi untuk memprediksi tingkat pendapatan individu berdasarkan dat
 
 ### 2. [Bank Marketing Prediction](./bank-marketing)
 Proyek prediksi keberhasilan kampanye pemasaran perbankan (apakah nasabah akan berlangganan deposito berjangka atau tidak).
-* **Proses:** Penanganan data tidak seimbang, pembersihan data, serta perbandingan beberapa algoritma klasifikasi.
+* **Proses:** *Data preprocessing*, eksplorasi data, dan perbandingan 6 algoritma klasifikasi (*Decision Tree*, *Random Forest*, *Gradient Boosting*, *Logistic Regression*, *Naive Bayes*, dan *SVM*).
 * **Model Terbaik:** *Gradient Boosting* dengan akurasi **89,94%** (*F1-Score* **0,44**).
 * **Isi Folder:** Notebook eksperimen (`.ipynb`), notebook *deployment*, dataset bersih (`.csv`), dan model terlatih (`.joblib`).
 
